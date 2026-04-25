@@ -1,0 +1,183 @@
+{
+  "@@locale": "en",
+  "onboarding_title_1": "AI-Powered\nSymptom Checker",
+  "onboarding_desc_1": "Describe how you feel, and let our advanced AI analyze your symptoms for initial guidance.",
+  "onboarding_title_2": "Keep Your Medical\nHistory Secure",
+  "onboarding_desc_2": "Access your previous diagnoses and health insights anytime, anywhere, stored securely.",
+  "onboarding_title_3": "Connect with\nProfessionals",
+  "onboarding_desc_3": "Find nearby doctors and specialists based on your AI-guided analysis for further care.",
+  "get_started": "Get Started",
+  "next": "Next",
+  "skip": "Skip",
+
+  "login_welcome_title": "Welcome\nBack!",
+  "login_welcome_desc": "Login to continue your health journey with our AI assistant.",
+  "email_hint": "Email Address",
+  "password_hint": "Password",
+  "forgot_password": "Forgot Password?",
+  "login_button": "Login",
+  "dont_have_account": "Don't have an account?",
+  "sign_up": "Sign Up",
+
+  "continue_button": "Continue",
+  "chooseLanguageEn":"Choose Your Language",
+  "choseBestLanguage":"Chose The Best Language For You",
+
+  "signup_title": "Join Our\nHealthcare Community",
+  "signup_desc": "Create an account to track your health and get AI-powered insights.",
+  "full_name": "Full Name",
+  "phone_number": "Phone Number",
+  "create_account": "Create Account",
+  "terms_agree": "By signing up, you agree to our ",
+  "terms_service": "Terms of Service",
+
+  "home_hello": "Hello,",
+  "home_check_status": "Check your health status",
+  "home_how_feeling": "How are you feeling\ntoday?",
+  "home_start_checkup": "Start AI Checkup",
+  "home_recent_diagnoses": "Recent Diagnoses",
+  "home_health_tips": "Health Tips",
+  "home_see_all": "See all",
+  "home_tip_water": "Drinking enough water daily can improve your skin and energy levels.",
+
+  "symptoms_title": "Select Symptoms",
+  "search_symptoms": "Search for a symptom...",
+  "analyze_selected": "Analyze Selected",
+  "loading_data": "Loading symptoms...",
+
+  "loading_desc": "Please wait, our AI is analyzing your symptoms to provide the most accurate result.",
+  "loading_step1": "Gathering selected symptoms...",
+  "loading_step2": "Connecting to AI Medical Server...",
+  "loading_step3": "Processing through Neural Network...",
+  "loading_step4": "Finalizing your diagnosis...",
+  "skip_test": "Skip Loading For test",
+
+  "result_title": "Diagnosis Result",
+  "predicted_condition": "Predicted Condition:",
+  "ai_confidence": "AI Confidence: {score}%",
+  "@ai_confidence": {
+    "placeholders": {
+      "score": { "type": "String" }
+    }
+  },
+  "medical_advice_title": "Medical Advice:",
+  "medical_advice_content": "Based on the symptoms provided, the AI predicts this condition. Please consult a professional doctor for a formal diagnosis and treatment plan. Avoid self-medication.",
+  "disclaimer_note": "Note: This is an AI-generated result and should not be used as a final medical prescription.",
+  "find_doctors": "Find Nearby Doctors",
+
+  "history_title": "Medical History",
+  "match_label": "Match",
+
+
+
+
+
+
+  "fungal_infection": "Fungal Infection",
+  "allergy": "Allergy",
+  "gerd": "GERD",
+  "chronic_cholestasis": "Chronic Cholestasis",
+  "drug_reaction": "Drug Reaction",
+  "peptic_ulcer_diseae": "Peptic Ulcer Disease",
+  "aids": "AIDS",
+  "diabetes": "Diabetes",
+  "gastroenteritis": "Gastroenteritis",
+  "bronchial_asthma": "Bronchial Asthma",
+  "hypertension": "Hypertension",
+  "migraine": "Migraine",
+  "cervical_spondylosis": "Cervical Spondylosis",
+  "paralysis_brain_hemorrhage": "Paralysis (Brain Hemorrhage)",
+  "jaundice": "Jaundice",
+  "malaria": "Malaria",
+  "chicken_pox": "Chicken Pox",
+  "dengue": "Dengue",
+  "typhoid": "Typhoid",
+  "hepatitis_a": "Hepatitis A",
+  "hepatitis_b": "Hepatitis B",
+  "hepatitis_c": "Hepatitis C",
+  "hepatitis_d": "Hepatitis D",
+  "hepatitis_e": "Hepatitis E",
+  "alcoholic_hepatitis": "Alcoholic Hepatitis",
+  "tuberculosis": "Tuberculosis",
+  "common_cold": "Common Cold",
+  "pneumonia": "Pneumonia",
+  "hemorrhoids": "Hemorrhoids",
+  "heart_attack": "Heart Attack",
+  "varicose_veins": "Varicose Veins",
+  "hypothyroidism": "Hypothyroidism",
+  "hyperthyroidism": "Hyperthyroidism",
+  "hypoglycemia": "Hypoglycemia",
+  "osteoarthristis": "Osteoarthritis",
+  "arthritis": "Arthritis",
+  "vertigo": "Vertigo",
+  "acne": "Acne",
+  "urinary_tract_infection": "Urinary Tract Infection",
+  "psoriasis": "Psoriasis",
+  "impetigo": "Impetigo",
+
+
+
+  "help_center": "Help Center",
+  "contact_us": "Contact Us",
+  "faqs": "FAQs",
+  "hi": "Hi",
+  "how_can_we_help": "How can we help you?",
+  "support_subtitle": "Our team is always available to answer your medical and technical inquiries.",
+  "chat": "Chat",
+  "email": "Email",
+  "call": "Call",
+  "faq_q1": "How does AI diagnosis work?",
+  "faq_a1": "Our app uses a TFLite model trained on thousands of medical cases to analyze symptoms accurately.",
+  "faq_q2": "Is my health data safe?",
+  "faq_a2": "Absolutely, all data is encrypted and never shared with third parties.",
+  "faq_q3": "How can I update my profile?",
+  "faq_a3": "Go to the settings screen and select 'Edit Profile'.",
+
+
+
+  "smart_diagnosis": "Smart Diagnosis",
+  "your_private_space": "Your Private Space",
+  "describe_symptoms_hint": "Tell us how you feel... e.g., 'I have a throbbing headache on the left side for two hours'",
+  "quick_tip_desc": "Tip: The more accurate your description, the better the AI results.",
+  "start_smart_analysis": "Start Smart Analysis",
+
+
+
+  "profile": "Profile",
+  "personal_information": "Personal Information",
+  "help_center": "Help & Support",
+  "logout": "Logout",
+
+
+  "change_language": "App Language",
+  "select_language": "Select Language",
+
+
+  "result_title": "Diagnosis Results",
+  "possible_diagnoses": "Possible Diagnoses",
+  "next_steps": "Next Steps",
+  "find_doctors": "Find Doctors",
+  "disclaimer_note": "Note: This diagnosis was generated by AI and is not a substitute for professional medical advice.",
+
+
+
+  "personal_information": "Personal Information",
+  "full_name": "Full Name",
+  "email": "Email Address",
+  "phone_number": "Phone Number",
+  "age": "Age",
+  "years_old": "Years Old",
+  "edit_profile": "Edit Profile",
+
+  "age": "Age",
+  "bloodType": "Blood Type",
+  "years": "Years",
+
+  "save_changes": "Save Changes",
+  "profile_updated_success": "Profile Updated Successfully",
+  "error_occurred": "An error occurred, please try again"
+
+
+
+
+}

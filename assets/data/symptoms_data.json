@@ -1,0 +1,179 @@
+{
+  "categories": [
+    {
+      "id": "dermatological",
+      "name_en": "Dermatological",
+      "name_ar": "الأعراض الجلدية",
+      "symptoms": [
+        {"en": "itching", "ar": "حكة"},
+        {"en": "skin_rash", "ar": "طفح جلدي"},
+        {"en": "nodal_skin_eruptions", "ar": "بثور عقدية"},
+        {"en": "dischromic_patches", "ar": "بقع متغيرة اللون"},
+        {"en": "pus_filled_pimples", "ar": "بثور مليئة بالصديد"},
+        {"en": "blackheads", "ar": "رؤوس سوداء"},
+        {"en": "scurring", "ar": "ندبات"},
+        {"en": "skin_peeling", "ar": "تقشر الجلد"},
+        {"en": "silver_like_dusting", "ar": "قشور فضية"},
+        {"en": "small_dents_in_nails", "ar": "نقرات صغيرة في الأظافر"},
+        {"en": "inflammatory_nails", "ar": "التهاب الأظافر"},
+        {"en": "blister", "ar": "بثور مائية"},
+        {"en": "red_sore_around_nose", "ar": "قروح حمراء حول الأنف"},
+        {"en": "yellow_crust_ooze", "ar": "إفرازات قشرية صفراء"}
+      ]
+    },
+    {
+      "id": "gastrointestinal",
+      "name_en": "Gastrointestinal & Liver",
+      "name_ar": "الجهاز الهضمي والكبد",
+      "symptoms": [
+        {"en": "stomach_pain", "ar": "ألم في المعدة"},
+        {"en": "acidity", "ar": "حموضة"},
+        {"en": "ulcers_on_tongue", "ar": "تقرحات اللسان"},
+        {"en": "vomiting", "ar": "قيء"},
+        {"en": "indigestion", "ar": "عسر هضم"},
+        {"en": "abdominal_pain", "ar": "ألم في البطن"},
+        {"en": "constipation", "ar": "إمساك"},
+        {"en": "diarrhoea", "ar": "إسهال"},
+        {"en": "stomach_bleeding", "ar": "نزيف في المعدة"},
+        {"en": "distention_of_abdomen", "ar": "انتفاخ البطن"},
+        {"en": "swelling_of_stomach", "ar": "تورم المعدة"},
+        {"en": "acute_liver_failure", "ar": "فشل كبدي حاد"},
+        {"en": "nausea", "ar": "غثيان"},
+        {"en": "loss_of_appetite", "ar": "فقدان الشهية"},
+        {"en": "yellowish_skin", "ar": "اصفرار الجلد"},
+        {"en": "dark_urine", "ar": "بول داكن"},
+        {"en": "yellow_urine", "ar": "بول أصفر"},
+        {"en": "yellowing_of_eyes", "ar": "اصفرار العينين"},
+        {"en": "fluid_overload", "ar": "احتباس السوائل"},
+        {"en": "history_of_alcohol_consumption", "ar": "تاريخ في استهلاك الكحول"}
+      ]
+    },
+    {
+      "id": "respiratory_ent",
+      "name_en": "Respiratory & ENT",
+      "name_ar": "الجهاز التنفسي والأنف والأذن",
+      "symptoms": [
+        {"en": "continuous_sneezing", "ar": "عطس مستمر"},
+        {"en": "cough", "ar": "سعال"},
+        {"en": "breathlessness", "ar": "ضيق تنفس"},
+        {"en": "phlegm", "ar": "بلغم"},
+        {"en": "throat_irritation", "ar": "تهيج الحلق"},
+        {"en": "sinus_pressure", "ar": "ضغط الجيوب الأنفية"},
+        {"en": "runny_nose", "ar": "سيلان الأنف"},
+        {"en": "congestion", "ar": "احتقان"},
+        {"en": "chest_pain", "ar": "ألم في الصدر"},
+        {"en": "patches_in_throat", "ar": "بقع في الحلق"},
+        {"en": "loss_of_smell", "ar": "فقدان حاسة الشم"},
+        {"en": "redness_of_eyes", "ar": "احمرار العينين"},
+        {"en": "blood_in_sputum", "ar": "دم في البلغم"}
+      ]
+    },
+    {
+      "id": "systemic_general",
+      "name_en": "Systemic & General",
+      "name_ar": "أعراض عامة وجهاز مناعي",
+      "symptoms": [
+        {"en": "shivering", "ar": "ارتجاف"},
+        {"en": "chills", "ar": "قشعريرة"},
+        {"en": "fatigue", "ar": "تعب وإرهاق"},
+        {"en": "weight_gain", "ar": "زيادة الوزن"},
+        {"en": "weight_loss", "ar": "فقدان الوزن"},
+        {"en": "lethargy", "ar": "خمول"},
+        {"en": "high_fever", "ar": "حمى عالية"},
+        {"en": "mild_fever", "ar": "حمى خفيفة"},
+        {"en": "sweating", "ar": "تعرق"},
+        {"en": "malaise", "ar": "وعكة صحية"},
+        {"en": "swelled_lymph_nodes", "ar": "تورم الغدد اللمفاوية"},
+        {"en": "sunken_eyes", "ar": "عيون غائرة"},
+        {"en": "dehydration", "ar": "جفاف"},
+        {"en": "fast_heart_rate", "ar": "تسارع ضربات القلب"},
+        {"en": "palpitations", "ar": "خفقان"},
+        {"en": "malaise", "ar": "شعور عام بالمرض"}
+      ]
+    },
+    {
+      "id": "neurological",
+      "name_en": "Neurological & Sensory",
+      "name_ar": "الأعراض العصبية والحواس",
+      "symptoms": [
+        {"en": "headache", "ar": "صداع"},
+        {"en": "dizziness", "ar": "دوار"},
+        {"en": "altered_sensorium", "ar": "تغير في الحالة الذهنية"},
+        {"en": "unsteadiness", "ar": "عدم استقرار"},
+        {"en": "loss_of_balance", "ar": "فقدان التوازن"},
+        {"en": "lack_of_concentration", "ar": "قلة التركيز"},
+        {"en": "visual_disturbances", "ar": "اضطرابات بصرية"},
+        {"en": "blurred_and_distorted_vision", "ar": "رؤية ضبابية ومشوشة"},
+        {"en": "pain_behind_the_eyes", "ar": "ألم خلف العينين"},
+        {"en": "slurred_speech", "ar": "تداخل الكلام"},
+        {"en": "spinning_movements", "ar": "حركات دورانية (دوار)"}
+      ]
+    },
+    {
+      "id": "musculoskeletal",
+      "name_en": "Musculoskeletal",
+      "name_ar": "الجهاز العضلي والحركي",
+      "symptoms": [
+        {"en": "joint_pain", "ar": "ألم المفاصل"},
+        {"en": "muscle_wasting", "ar": "ضمور العضلات"},
+        {"en": "back_pain", "ar": "ألم الظهر"},
+        {"en": "neck_pain", "ar": "ألم الرقبة"},
+        {"en": "muscle_weakness", "ar": "ضعف العضلات"},
+        {"en": "stiff_neck", "ar": "تصلب الرقبة"},
+        {"en": "swelling_joints", "ar": "تورم المفاصل"},
+        {"en": "movement_stiffness", "ar": "تصلب الحركة"},
+        {"en": "painful_walking", "ar": "ألم عند المشي"},
+        {"en": "muscle_pain", "ar": "ألم عضلي"},
+        {"en": "knee_pain", "ar": "ألم الركبة"},
+        {"en": "hip_joint_pain", "ar": "ألم مفصل الورك"},
+        {"en": "weakness_in_limbs", "ar": "ضعف في الأطراف"},
+        {"en": "cramps", "ar": "تشنجات"}
+      ]
+    },
+    {
+      "id": "urinary_reproductive",
+      "name_en": "Urinary & Reproductive",
+      "name_ar": "الجهاز البولي والتناسلي",
+      "symptoms": [
+        {"en": "burning_micturition", "ar": "حرقان عند التبول"},
+        {"en": "spotting_urination", "ar": "تنقيط البول"},
+        {"en": "bladder_discomfort", "ar": "انزعاج في المثانة"},
+        {"en": "foul_smell_of_urine", "ar": "رائحة كريهة للبول"},
+        {"en": "continuous_feel_of_urine", "ar": "رغبة مستمرة في التبول"},
+        {"en": "pain_during_bowel_movements", "ar": "ألم عند التبرز"},
+        {"en": "pain_in_anal_region", "ar": "ألم في منطقة الشرج"},
+        {"en": "bloody_stool", "ar": "براز دموي"},
+        {"en": "irritation_in_anus", "ar": "تهيج في الشرج"}
+      ]
+    },
+    {
+      "id": "psychological_endocrine",
+      "name_en": "Psychological & Endocrine",
+      "name_ar": "الحالة النفسية والهرمونية",
+      "symptoms": [
+        {"en": "anxiety", "ar": "قلق"},
+        {"en": "mood_swings", "ar": "تقلبات مزاجية"},
+        {"en": "restlessness", "ar": "تململ وعدم راحة"},
+        {"en": "depression", "ar": "اكتئاب"},
+        {"en": "irritability", "ar": "سرعة الانفعال"},
+        {"en": "excessive_hunger", "ar": "جوع مفرط"},
+        {"en": "increased_appetite", "ar": "زيادة الشهية"},
+        {"en": "polyuria", "ar": "تبول مفرط"},
+        {"en": "puffy_face_and_eyes", "ar": "انتفاخ الوجه والعينين"},
+        {"en": "enlarged_thyroid", "ar": "تضخم الغدة الدرقية"},
+        {"en": "brittle_nails", "ar": "أظافر هشّة"},
+        {"en": "swollen_extremeties", "ar": "تورم الأطراف"},
+        {"en": "irregular_sugar_level", "ar": "مستوى سكر غير منتظم"},
+        {"en": "cold_hands_and_feets", "ar": "برودة اليدين والقدمين"},
+        {"en": "toxic_look_typhos", "ar": "مظهر مجهد (تيفوس)"},
+        {"en": "obesity", "ar": "سمنة"},
+        {"en": "extra_marital_contacts", "ar": "علاقات خارج إطار الزواج"},
+        {"en": "drying_and_tingling_lips", "ar": "جفاف وتنميل الشفاه"},
+        {"en": "bruising", "ar": "كدمات"},
+        {"en": "swollen_legs", "ar": "تورم الساقين"},
+        {"en": "swollen_blood_vessels", "ar": "تورم الأوعية الدموية"},
+        {"en": "prominent_veins_on_calf", "ar": "أوردة بارزة في الساق"}
+      ]
+    }
+  ]
+}
